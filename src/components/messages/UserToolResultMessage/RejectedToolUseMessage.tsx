@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import * as React from 'react';
 import { Text } from '../../../ink.js';
 import { MessageResponse } from '../../MessageResponse.js';

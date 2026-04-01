@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import React from 'react';
 import { Box, Link, Text } from '../ink.js';
 import { Select } from './CustomSelect/index.js';

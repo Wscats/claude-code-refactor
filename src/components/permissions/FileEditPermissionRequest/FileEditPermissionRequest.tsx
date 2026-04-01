@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import { basename, relative } from 'path';
 import React from 'react';
 import { FileEditToolDiff } from 'src/components/FileEditToolDiff.js';

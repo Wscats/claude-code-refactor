@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import chalk from 'chalk';
 import React from 'react';
 import { useClipboardImageHint } from '../hooks/useClipboardImageHint.js';

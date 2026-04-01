@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import setWith from 'lodash-es/setWith.js';
 import * as React from 'react';
 import { Box, Text, useTheme } from '../ink.js';

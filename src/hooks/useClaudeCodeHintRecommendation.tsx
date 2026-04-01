@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 /**
  * Surfaces plugin-install prompts driven by `<claude-code-hint />` tags
  * that CLIs/SDKs emit to stderr. See docs/claude-code-hints.md.

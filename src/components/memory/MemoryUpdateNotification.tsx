@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import { homedir } from 'os';
 import { relative } from 'path';
 import React from 'react';

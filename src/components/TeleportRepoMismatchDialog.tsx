@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import React, { useCallback, useState } from 'react';
 import { Box, Text } from '../ink.js';
 import { getDisplayPath } from '../utils/file.js';

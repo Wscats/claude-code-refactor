@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import type { StructuredPatchHunk } from 'diff';
 import { resolve } from 'path';
 import React, { useMemo } from 'react';

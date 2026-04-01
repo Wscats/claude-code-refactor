@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import * as React from 'react';
 import { Box, Text } from '../../ink.js';
 import { getAgentName, getTeammateColor, getTeamName } from '../../utils/teammate.js';

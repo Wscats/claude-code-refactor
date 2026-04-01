@@ -1,4 +1,3 @@
-import { c as _c } from "react/compiler-runtime";
 import React, { createContext, useContext, useMemo } from 'react';
 import { Mailbox } from '../utils/mailbox.js';
 const MailboxContext = createContext<Mailbox | undefined>(undefined);
